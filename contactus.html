@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="assstylesheet.css" type="text/css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    .contact
+    {
+        display:grid;
+        background-color:transparent;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+       
+    }
+    .detail{
+        grid-area:con;
+       border-color: white;
+        border-style: double;
+        display: flex;
+    }
+    .detail1{
+        background-color:transparent;
+    }
+    .contactform{
+        grid-area: conf;
+        background-color: transparent;
+    }
+    .tableform td{
+        padding:1px;
+    }
+  #submit{
+    background-color:black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    }
+ .submit:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+  .reset:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+  .eform{
+     background-color:white;
+     color: black;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+  .formlabel{
+    font-family: Arial, Helvetica, sans-serif;
+
+  }
+  @media(min-width:100px) and (max-width:400px)
+  {
+     .contact
+    {   
+        
+        grid-template-rows:25% 100%;
+        grid-template-columns:auto;
+        grid-template-areas:"con" "conf";
+        gap:5px;
+        padding:3px;
+
+    }
+    .detail{
+        
+        width:100%;
+        height:auto;
+        border-top:0px;
+        border-left: 0px;
+        border-right: 0px;
+        border-bottom:8px;
+        border-color: white;
+        border-style: double;
+        flex-direction: column;
+         gap:1px;
+         padding-left:5px;
+    }
+    .detail1{
+         height:25px;
+        width:100%;
+        font-size:12px;
+        margin:1px;
+        
+    }
+     .detail1:hover{
+        font-weight: bold;
+        font-size:13px;
+    }
+    .contactform{
+        height: 60vh;
+        position:relative;
+        left:1vw;
+        top:1px;
+        font-size:10px;
+        font-weight: bold;
+          
+
+  }
+    .submit{
+     position:relative;
+     top:5px;
+     left:20px;
+  }
+   #submit{
+    height: 25px;
+    width: 60px;
+    padding: 8px;
+    border-radius: 5px;
+    font-size:10px;
+   }
+  .submit:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+  .reset{
+   position:relative;
+    top: 5px;
+    left:20px;
+  }
+   .reset:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+ 
+  .eform{
+    font-size:x-small;
+    padding: 2px;
+    width:80%;
+
+  }
+}
+   
+  @media(min-width:401px) and (max-width:766.5px)
+  {
+    .contact
+    {
+         grid-template-rows:15% 100%;
+        grid-template-columns:100%;
+        grid-template-areas:"con" "conf";
+        gap:10px;
+        padding:10px;
+
+    }
+    .detail{
+        width:100%;
+        height:fit-content;
+        border-top:0px;
+        border-left: 0px;
+        border-right: 0px;
+        border-bottom:8px;
+        border-color: white;
+        border-style: double;
+        flex-direction: row;
+        flex-wrap:wrap;
+        gap:10px;
+        
+    }
+    .detail1{
+        height:30px;
+        width:40%;
+        font-size:10px;
+        margin:1px;
+      
+    }
+    .detail1:hover{
+        font-weight: bold;
+    }
+    .contactform{
+        height: 70vh;
+        position:relative;
+        left:1vw;
+        top:10px;
+        font-size:12px;
+        font-weight: bold;
+  }
+     
+   #submit{
+    height: 30px;
+    width: 60px;
+    padding: 8px;
+    border-radius: 5px;
+    font-size:12px;
+   }
+ 
+  .submit{
+     position:relative;
+     top:10px;
+     left:20px;
+  }
+  .submit:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+  .reset{
+   position:relative;
+    top: 10px;
+    left:20px;
+  }
+   .reset:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+  .eform{
+    
+    font-size:medium;
+    padding: 5px;
+    width:80%;
+
+  }
+}
+
+ @media(min-width:767px) 
+      {
+    .contact
+    {
+        grid-template-columns:30% 60%;
+        grid-template-rows:75vh;
+        grid-template-areas:"con conf";
+        gap:10px;
+        padding:10px;
+
+    }
+    .detail{
+        
+       height: 75vh;
+        border-top:0px;
+        border-left: 0px;
+        border-right: 8px;
+        border-bottom:0px;
+        border-color: white;
+        border-style: double;
+        flex-direction:column;
+        gap:10px;
+        padding-left: 1vw;
+        
+    }
+    .detail1{
+        height:30px;
+        width:90%;
+        font-size:12px;
+        margin:5px;
+      
+    }
+    .detail1:hover{
+        font-weight:bold;
+    }
+     .contactform{
+        height: 75vh;
+        position:relative;
+        left:1vw;
+        top:15px;
+        font-size:12px;
+        font-weight: bold;
+  }
+     
+   #submit{
+    height:35px;
+    width:70px;
+    padding:8px;
+    border-radius:5px;
+    font-size:14px;
+   }
+ 
+  .submit{
+     position:relative;
+     top:5px;
+     left:20px;
+  }
+  .submit:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+  .reset{
+   position:relative;
+    top: 5px;
+    left:20px;
+  }
+   .reset:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+  .eform{
+    
+    font-size:medium;
+    padding:1vh;
+    width:60%;
+
+  }
+  }
+    
+</style>
+    
+</head> 
+<body>
+    <div class="sitecontainer">
+    <header><h1>Contact Us</h1>
+        <nav>
+             <a href="index.html">Home</a>
+             <a href="AboutMe.html">About Me</a>
+       
+             <a href="portfolio.html">Portfolio</a>
+             <a href="contactus.html">Contact Us</a>
+        </nav>
+        </header>
+        <section class="contact">
+            <div class="detail">   
+                <div class="detail1"><p><i class="fa-solid fa-phone"></i>&nbsp;&nbsp;&nbsp;+91 8012333340</pre></p></div>
+                 <div class="detail1"><p><i class="fa-solid fa-envelope"></i>&nbsp;&nbsp;&nbsp;  coolnaandhi@gmail.com</pre> </p></div> 
+                  <div class="detail1"><p><i class="fa-brands fa-linkedin"></i>&nbsp;&nbsp;&nbsp;  Nandhini Sivakumar</pre></p></div> 
+                  <div class="detail1"><p><i class="fa-brands fa-github"></i>&nbsp;&nbsp;&nbsp; nandhinis_diary</pre></p></div> 
+                   </div>
+                   <div class="contactform">
+                    <h3>Enquiry Form</h3>
+                    <form action="success.html" method="get">
+                    <table class="tableform"style height:800px;text-align: center;>
+                        <tr>
+                            <td><label id="formlabel">Name</label></td>
+                            <td><input class="eform" type="txt",name="name",value="" required></td>
+                        </tr>
+                         <tr>
+                            <td><label id="formlabel">Phone</label></td>
+                            <td><input class="eform" type="tel",name="phone",value="", min="0",max="0"pattern[0-9]{10},required></td>
+                        </tr>
+                         <tr>
+                            <td><label id="formlabel">Email</label></td>
+                            <td><input  class="eform" type="email" name="Email",value="" required></td>
+                    
+                        </tr>
+                         
+                         <tr>
+                            <td><label id="formlabel">Organisation Name</label></td>
+                            <td><input  class="eform" type="txt" name="companyname" value=""></td>
+    
+                        </tr>
+                        <tr>
+                            <td><label id="formlabel">Client Type</label></td>
+                            <td><input type="radio" name="client" value="">Individual<br>
+                             <input type="radio" name="client" value="">Organisation</td>
+                        </tr>
+                        <tr>
+                            <td><label id="formlabel">Services needed</label></td>
+                            <td><input type="checkbox" name="tools" value="Front End">Front End<br>
+                             <input type="checkbox" name="tools" value="Back End">Back End<br>
+                             
+                             <input   type="checkbox" name="tools" value="UX design">UX Design<br>
+                             <input   type="checkbox" name="tools" value="Graphic Design">Graphic Design<br>
+                             <input   type="checkbox" name="tools" value="Fullstack">Full Stack Development<br>
+                             <input   type="checkbox" name="tools" value="Database Management">Database Management</td>
+                            </td>
+                        </tr>
+                        <tr>
+
+                            <td><label id="formlabel">Budget</label></td>
+                            <td><select  class="eform">
+                                <option>5k-20k</option>
+                                <option>20-50k</option>
+                                <option>50-100k</option>
+                                <option>Hourly Basis</option>
+                
+                            </select></td>
+
+                            
+                        </tr>
+                        <tr>
+                            <td><label id="formlabel">Description</label>
+                            <td><textarea  class="eform" required cols="60",rows="350" value="description"> </textarea></td>
+                        </tr>
+                         <tr>
+                           <td><label id="formlabel">Deadline Date</label></td>
+                            <td><input  class="eform" type="date" name="deadline" value=""></td>
+                            
+                         </tr>
+                         <tr>
+                            <td>
+                                <input id="submit" class="submit" type="submit" value="SUBMIT"></td>
+                           <td><input id="submit" class="reset" type="reset" value="RESET">
+                            </td>
+                         </tr>
+                    </table>
+                          
+                    </form>
+                   </div>
+                  
+        </section>
+         <footer>
+        <p align="right"><b>www.nandhini.com</b></p>
+    </footer>
+     </div>   
+</body>
+</html>

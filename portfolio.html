@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfoliopage</title>
+     <link rel="stylesheet" href="assstylesheet.css" type="text/css"/>
+      <style> section{
+
+          background-color: transparent;
+            display:grid;
+        font-family: Arial, Helvetica, sans-serif;   
+        } 
+        .project{
+            grid-area: pro;
+            color:white;
+            padding:10px;
+            display:flex;
+            background-color:transparent;
+            height:auto;
+        }
+      .sec{
+            background-color:transparent;
+           
+            
+        }
+     
+        .space{
+            grid-area:sp;
+            display:flex;
+            background-color:transparent;    
+            justify-items: center;    
+        }
+        .proimg{
+            background-color:transparent;
+            margin:10px;
+            border-style:double;
+            border-width: 5px;
+            border-color: white;
+            justify-content: center;
+            align-items: center;
+            padding:20px;
+            color: white;
+            overflow: hidden;
+            font-size: 10px;
+            display:flex;
+            .typing{
+                display:none;
+            }
+        }
+
+        @media(min-width:420px) and (max-width:576px) 
+        {
+        section{
+            width:100%;
+            height:auto; 
+           grid-template-rows: 12% 80%;
+            grid-template-columns:100%;
+            grid-template-areas: "pro" "sp";
+            gap:10px;
+           
+          
+        } 
+        .project{
+            padding-top:5px;
+            padding-bottom:10px;
+            padding-left:5px;
+            padding-right:5px;
+            border-right: 0px;
+            border-left: 0px;
+            border-top: 0px;
+            border-bottom: 10px;
+            border-color: white;
+            border-style: double;
+            flex-direction: row;
+
+        }
+     .sec{
+            padding:5px;
+            height:50px;
+            width:20%;
+            margin:10px;
+            font-size:12px;
+            text-align: center;
+            
+        }
+     .sec:hover{
+
+            background-color:transparent;
+             border-right:0px;
+            border-left:0px;
+            border-top:5px;
+            border-bottom:0px;
+            border-color: white;
+            border-style: solid;
+        }
+        .space{
+            padding:10px;
+            flex-direction: column;
+        }
+        .proimg{
+            height:200px;
+            width:170px;
+            position:relative;
+            left:25vw;
+            top:10px;
+        }
+        
+        
+      @keyframes typing {
+            from{
+                opacity: 0;
+            }
+            to{
+                opacity: 1;
+            }     
+        }
+       .placeholder{
+        height:200px;
+        width:170px;
+       }
+             
+        .proimg:hover
+        {
+            .placeholder{
+                height:100px;
+                width:50px;
+            }
+            .typing{
+                display:block;
+            }
+            flex-direction: row;
+            overflow:scroll;
+            height:auto;
+            width:90%;
+            background-color: black;
+            border-style:solid;
+            border-width: 5px;
+            border-color: white;
+            justify-content:justify;
+            align-items: center;
+            padding:10px;
+            gap:10px;
+            color: white;
+            animation: typing 2s ease-in;
+            font-size:12px;
+            transition:0.2s;  
+            position:relative;
+            left:2vw;
+            top:10px;
+        }
+    }
+
+     @media(min-width:576px) and (max-width:767px) 
+        {
+        section{
+            width:100%;
+            height:auto; 
+           grid-template-columns: 28% 72%;
+            grid-template-rows:auto;
+            grid-template-areas: "pro sp";
+            gap:15px;
+           
+          
+        } 
+        .project{
+            padding-top:10px;
+            padding-bottom:10px;
+            padding-left:15px;
+            padding-right:15px;
+            border-right: 10px;
+            border-left: 0px;
+            border-top: 0px;
+            border-bottom: 0px;
+            border-color: white;
+            border-style: double;
+            flex-direction: column;
+
+        }
+     .sec{
+            padding:5px;
+            height:50px;
+            width:75%;
+            margin:10px;
+            font-size:14px;
+            text-align: center;
+            
+        }
+     .sec:hover{
+
+            background-color:transparent;
+             border-right:0px;
+            border-left:0px;
+            border-top:0px;
+            border-bottom:8px;
+            border-color: white;
+            border-style: solid;
+        }
+        .space{
+            padding:20px;
+            flex-direction: column;
+        }
+        .proimg{
+            height:150px;
+            width:100px;
+            position:relative;
+            left:5vw;
+            top:10px;
+        }
+        
+        
+      @keyframes typing {
+            from{
+                opacity: 0;
+            }
+            to{
+                opacity: 1;
+            }     
+        }
+       .placeholder{
+        height:150px;
+        width:100px;
+       }
+             
+        .proimg:hover
+        {
+            .placeholder{
+                height:100px;
+                width:50px;
+            }
+            .typing{
+                display:block;
+            }
+            flex-direction: row;
+            overflow:scroll;
+            height:auto;
+            width:80%;
+            background-color: black;
+            border-style:solid;
+            border-width: 5px;
+            border-color: white;
+            justify-content:justify;
+            align-items: center;
+            padding:10px;
+            gap:10px;
+            color: white;
+            animation: typing 2s ease-in;
+            font-size:12px;
+            transition:0.2s;  
+            position:relative;
+            left:0.5vw;
+            top:10px;
+        }
+    }
+    @media(min-width:767px)
+        {
+        section{
+            width:100%;
+            height:70vh; 
+           grid-template-columns: 28% 72%;
+            grid-template-rows:auto;
+            grid-template-areas: "pro sp";
+            gap:15px;
+           
+          
+        } 
+        .project{
+            padding-top:10px;
+            padding-bottom:10px;
+            padding-left:20px;
+            padding-right:20px;
+            border-right: 10px;
+            border-left: 0px;
+            border-top: 0px;
+            border-bottom: 0px;
+            border-color: white;
+            border-style: double;
+            flex-direction: column;
+
+        }
+     .sec{
+            padding:5px;
+            height:50px;
+            width:75%;
+            margin:10px;
+            font-size:14px;
+            text-align: center;
+            
+        }
+     .sec:hover{
+
+            background-color:transparent;
+             border-right:0px;
+            border-left:0px;
+            border-top:0px;
+            border-bottom:8px;
+            border-color: white;
+            border-style: solid;
+        }
+        .space{
+            padding:20px;
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+        .proimg{
+            height:150px;
+            width:100px;
+            position:relative;
+            left:5vw;
+            top:10px;
+        }
+        
+        
+      @keyframes typing {
+            from{
+                opacity: 0;
+            }
+            to{
+                opacity: 1;
+            }     
+        }
+       .placeholder{
+        height:150px;
+        width:100px;
+       }
+             
+        .proimg:hover
+        {
+            .placeholder{
+                height:100px;
+                width:50px;
+            }
+            .typing{
+                display:block;
+            }
+            flex-direction: row;
+            overflow:scroll;
+            height:auto;
+            width:70%;
+            background-color: black;
+            border-style:solid;
+            border-width: 5px;
+            border-color: white;
+            justify-content:justify;
+            align-items: center;
+            padding:10px;
+            gap:10px;
+            color: white;
+            animation: typing 2s ease-in;
+            font-size:12px;
+            transition:0.2s;  
+            position:relative;
+            left:0.1vw;
+            top:10px;
+        }
+    }
+       @media(max-width:420px)
+        {
+        section{
+            width:100%;
+            height:auto; 
+           grid-template-rows: 12% 80%;
+            grid-template-columns:100%;
+            grid-template-areas: "pro" "sp";
+            gap:10px;
+           
+          
+        } 
+        .project{
+            padding-top:5px;
+            padding-bottom:10px;
+            padding-left:5px;
+            padding-right:5px;
+            border-right: 0px;
+            border-left: 0px;
+            border-top: 0px;
+            border-bottom: 10px;
+            border-color: white;
+            border-style: double;
+            flex-direction: row;
+            gap:0.5vw;
+            
+
+        }
+     .sec{
+            padding:4px;
+            height:40px;
+            width:20%;
+          
+            font-size:10px;
+            text-align:center;
+            
+        }
+     .sec:hover{
+
+            background-color:transparent;
+             border-right:0px;
+            border-left:0px;
+            border-top:5px;
+            border-bottom:0px;
+            border-color: white;
+            border-style: solid;
+        }
+        .space{
+            padding:2px;
+            flex-direction: column;
+        }
+        .proimg{
+            height:100px;
+            width:70px;
+            position:relative;
+            top:5px;
+            left:25vw;
+        }
+        
+        
+      @keyframes typing {
+            from{
+                opacity: 0;
+            }
+            to{
+                opacity: 1;
+            }     
+        }
+       .placeholder{
+        height:100px;
+        width:70px;
+       }
+             
+        .proimg:hover
+        {
+            .placeholder{
+                height:80px;
+                width:40px;
+            }
+            .typing{
+                display:block;
+            }
+             position:relative;
+            top:5px;
+            left:1px;
+          
+            flex-direction:row;
+            overflow:scroll;
+            height:auto;
+            width:80%;
+            background-color: black;
+            border-style:solid;
+            border-width: 5px;
+            border-color: white;
+            justify-content:justify;
+            align-items: center;
+            padding:5px;
+            gap:1vw;
+            color: white;
+            animation: typing 2s ease-in;
+            font-size:12px;
+            transition:0.2s;  
+        }
+    }
+   
+        
+        </style>
+</head>
+<body>
+    <div class="sitecontainer">
+    <header>
+        <h1>Project Portfolio</h1>
+
+       <nav>
+        
+       <a href="index.html">Home</a>
+        <a href="AboutMe.html">About Me</a>
+       
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contactus.html">Contact Us</a>
+        </nav>
+</header>
+<section>
+        <div class="project">
+        <div class="sec">
+            <h3>Web Design</h3></div>
+             <div class="sec">
+            <h3>Graphic Design</h3></div>
+             <div class="sec">
+            <h3>Ux Design</h3></div>
+             <div class="sec">
+            <h3>Backend Support</h3></div>
+
+       
+        </div>
+        <div class="space">
+            <div class="proimg">
+                <img  class="placeholder" src="https://th.bing.com/th/id/OIP.gI-sYvF3eP2s_FVR5KHSrQHaHa?w=145&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="image not found">
+                <div class="typing">
+                <h3>Desktop based hospital Management system</h3>
+                <p>Created a desktop based application to manage patient data and prescriptions using core JAVA.
+                    Data are stored in Microsoft Access and retrived and updated with SQL queries </p>
+            </div>
+                    </div>
+             <div class="proimg">
+                <img class="placeholder" src="https://th.bing.com/th/id/OIP.-ZSLN_yS0SNngcE2bZa0UwHaG8?w=168&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="image not found">
+               <div class="typing">
+                <h3>Portfolio Page with HTML and CSS</h3>
+                <p>Created a Portfolio page with HTML and CSS including landing pages, animations,transients, gradients and form validations</p>
+            </div>
+            </div>
+             <div class="proimg">
+                <img class="placeholder" src="https://th.bing.com/th/id/OIP.gpxF5Xyp-GBK5uUIa0yhRgHaHa?w=151&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="image not found">
+               <div class="typing">
+                <h3>UX design for Movie ticket booking platform</h3>
+                <p>Created a Wireframe for improving the UX design of exsisting movie booking app </p>
+            </div>
+            </div> 
+             
+             
+        </div>
+
+</section>
+ <footer>
+        <p align="right"><b>www.nandhini.com</b></p>
+    </footer>
+    </div>
+</body>
+</html>
